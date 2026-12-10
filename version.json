@@ -1,5 +1,5 @@
 {
   "version": "1.1.0",
-  "notes": "Practice chat bots in The Construct, a Drill down follow-up scan, clearer setup cards and report wording, and a new loading screen.",
-  "gradingRules": "v28"
+  "notes": "A first-run welcome screen, the Operator helper panel, a new light look, live logs for command-line scans, and clearer report wording. The grading rules changed: an unconfirmed defended result now goes to a person.",
+  "gradingRules": "v34"
 }
