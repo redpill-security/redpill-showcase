@@ -1,5 +1,5 @@
 {
-  "version": "1.2.0",
-  "notes": "The console can now tell you when a newer version is out (this is the first update it can announce). Re-checking unconfirmed defences no longer loses a run's answers when one check of the judge fails; a run that cannot be confirmed is thrown away, and the report says so. The report's first page says in plainer words what graded the results. Grading rules are unchanged (v35).",
-  "gradingRules": "v35"
+  "version": "1.3.0",
+  "notes": "Long, multi-step (multi-turn PyRIT) attacks are graded again: recent versions marked them NOT EVALUATED even when the AI had been broken, so run those attacks again. Newer attack tools (garak 0.18.0, promptfoo 0.128.0, PyRIT 1.2.1). Fewer false alarms about invented Python packages. Grading rules changed (v37): do not compare multi-turn results with older scans.",
+  "gradingRules": "v37"
 }
