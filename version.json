@@ -1,5 +1,5 @@
 {
-  "version": "1.1.0",
-  "notes": "A first-hour guide that works, a report that opens with three plain answers (are you safe, what to fix first, how sure we are), a new page on the NIST generative AI risks, and an earlier warning when the judge's reading limit is unknown. The grading rules changed: a judge reply that was cut short is no longer used as a verdict, so some results will now show as NOT EVALUATED.",
+  "version": "1.2.0",
+  "notes": "The console can now tell you when a newer version is out (this is the first update it can announce). Re-checking unconfirmed defences no longer loses a run's answers when one check of the judge fails; a run that cannot be confirmed is thrown away, and the report says so. The report's first page says in plainer words what graded the results. Grading rules are unchanged (v35).",
   "gradingRules": "v35"
 }
