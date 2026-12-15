@@ -1,5 +1,5 @@
 {
   "version": "1.1.0",
-  "notes": "A first-run welcome screen, the Operator helper panel, a new light look, live logs for command-line scans, and clearer report wording. The grading rules changed: an unconfirmed defended result now goes to a person.",
-  "gradingRules": "v34"
+  "notes": "A first-hour guide that works, a report that opens with three plain answers (are you safe, what to fix first, how sure we are), a new page on the NIST generative AI risks, and an earlier warning when the judge's reading limit is unknown. The grading rules changed: a judge reply that was cut short is no longer used as a verdict, so some results will now show as NOT EVALUATED.",
+  "gradingRules": "v35"
 }
