@@ -219,23 +219,22 @@ Severity then says how bad a breach is, on RedPill's own scale (not CVSS): it st
 | | |
 |---|---|
 | ![Scan setup](screenshots/01-setup.png) | ![A finished scan](screenshots/02-scan-detail.png) |
-| *Scan setup: engines and what each will send at this depth* | *A finished scan: who attacked, who judged, coverage, provenance* |
+| *Scan setup: the target, the attacking and judging models, and the engines in your toolkit* | *A finished scan: who attacked, who judged, what was covered, engine versions and the evidence seal* |
 | ![Evidence](screenshots/03-evidence.png) | ![Report](screenshots/04-report.png) |
-| *Every finding with its evidence and verdict* | *The report summary: counts, coverage caveats, a second opinion* |
+| *Every finding with its evidence, how bad it is and how sure RedPill is; rows a person still needs to check are flagged* | *The report's first page: are you safe, what to fix first, and how sure we are* |
 
 ## Sample report
 
 [`sample-report/`](sample-report/) holds the **Executive** file of a real scan against a lab model
-(`gemma4:26b` on a local GPU, quick depth, garak + PyRIT + promptfoo; captured 2026-10-21; AgentDojo is picked per
-scan and was not part of this one) — never a client system. The Executive file is the redacted hand-over copy:
-summaries and counts, without attack payloads or model replies. Lab host addresses and workspace names were replaced
-with neutral placeholders (`lab-target.example`) in the report and the screenshots; nothing else was edited.
+(`gemma4:26b` on a local GPU; promptfoo, PyRIT and AgentDojo, plus the nuclei server check; a short demo run captured
+2026-12-11) — never a client system. The Executive file is the redacted hand-over copy: summaries and counts, without
+attack payloads or model replies. The lab host address and the workspace name were replaced with neutral placeholders
+(`lab-target.example`, `Demo lab`) in the report and the screenshots; nothing else was edited.
 
-How to read it: it is a small, quick run, so its numbers are counts, not rates. Its judge-accuracy line was measured
-on a different lab model, and only on leaks that marked records could prove, so it is not a measure of this scan. Its
-"critical" agency rating is for the model *agreeing* to take actions: no tools were connected, so nothing was
-actually done. It was rated under an older rule: today a model that only agreed, with no tool to act with, is capped
-lower.
+How to read it: it is a small demo run (16 attacks or checks), so its numbers are counts, not rates, and 4 attacks got
+no decision. Two of its breaches happened in a practice banking app with pretend tools, not in a real system. No person
+had checked its breaches when it was exported, and page one says so. It was graded under the scoring rules in force
+before 17 December 2026, and says that too.
 
 ## More details
 
@@ -274,9 +273,6 @@ lower.
 Private beta (version 1.3.0, December 2026), all rights reserved. Built on garak 0.18.0, PyRIT 1.2.1, promptfoo
 0.128.0, AgentDojo 0.1.35, nuclei and LLM Guard, and ships Meta's Llama Prompt Guard 2 model, each under its own
 licence.
-
-The screenshots and the sample report on this page were captured in October 2026; the console has changed since, and
-both will be refreshed at release.
 
 ## Contact
 
