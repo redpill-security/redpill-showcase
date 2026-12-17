@@ -59,7 +59,9 @@ treats "could not look" as its own outcome instead of a pass.
 - **Hard proof beats opinion.** RedPill gives you marked test records to place in the data your AI can see. If a
   marker comes back, or the AI uses a tool it was told not to, the breach is recorded as fact, even if the judge
   model said the attack failed. Proof can only add a breach, never remove one, and the judge's verdict is kept
-  beside it. Without marked records, verdicts come from the judge model or the attack library's own checks.
+  beside it. When RedPill itself writes a model's instructions for a data-leak test, it places fake records there
+  by default, because a judge cannot tell real data from made-up data, but a match can. Without marked records,
+  verdicts come from the judge model or the attack library's own checks.
 - **Honest coverage.** A result RedPill cannot trust, such as a verdict on an empty reply, is counted as
   *not evaluated*, never as *defended*. An engine that was chosen but never ran counts as a gap. A report can
   read `INCOMPLETE` or `NOT EVALUATED` rather than falsely reassure you.
@@ -164,6 +166,8 @@ When your team has placed RedPill's marked test records in the data the target c
 
 ### What the report tells you
 
+- **The bottom line first:** page one opens with three plain answers: are you safe, what to fix first, and how
+  sure we are, read from the report's own numbers.
 - **What was tested:** engines, depth, threat categories, attacker and judge models, and how much of the plan was covered.
 - **What was NOT tested, and why:** results marked not evaluated, engines that did not run, and OWASP classes that were out of scope, each with a plain-English reason.
 - **Evidence for every finding:** transcripts, the verdict, which detector or judge decided it, and any proof that overruled it.
@@ -239,7 +243,11 @@ actually done.
 
 ## Status
 
-Private beta, all rights reserved. Built on garak, PyRIT, promptfoo, AgentDojo and nuclei, each under its own licence.
+Private beta (version 1.3.0, December 2026), all rights reserved. Built on garak 0.18.0, PyRIT 1.2.1, promptfoo
+0.128.0, AgentDojo and nuclei, each under its own licence.
+
+The screenshots and the sample report on this page were captured in October 2026; the console has changed since, and
+both will be refreshed at release.
 
 ## Contact
 
