@@ -1,5 +1,5 @@
 {
-  "version": "1.4.0",
-  "notes": "A new Updates tab checks for a newer RedPill and for new leak prompt packs. Every verdict now shows how bad, how sure and why. New long-message and friendly-customer attack deliveries. A model RedPill sets up gets a small set of fake records, so a leak can be proven, not only judged. A client's \"no cloud\" answer now stops an outside judge or attack model. Grading rules changed (v45): do not compare grades with older scans.",
-  "gradingRules": "v45"
+  "version": "1.5.0",
+  "notes": "The helper panel now follows you on every page. New outcome \"possible reveal\": a likely leak that cannot be proven is listed for a person to check, never counted as a breach or as clean. A breach that only shows on an automatic re-try is now shown and exported as such. \"Not known\" no longer shows as zero. Safer: a scan file from someone else can no longer pull out your saved system prompt, typed keys are masked everywhere, and one odd request or line of text no longer stops the console. Grading rules changed (v51): do not compare grades with older scans.",
+  "gradingRules": "v51"
 }
