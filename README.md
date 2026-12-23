@@ -1,3 +1,5 @@
+![RedPill: we attack chatbots. On purpose.](images/redpill-banner.png)
+
 # RedPill
 
 ### Test your AI the way an attacker would — and get a report that says plainly what was tested and what was not.
@@ -26,7 +28,7 @@ agents hijacked through the data they read.
 | **How does it work?** | [How it works](#how-it-works) · [Reporting and compliance](#reporting-and-compliance) · [More details](#more-details) |
 | **Can I see it?** | [Screenshots](#screenshots) · [Sample report](#sample-report) |
 | **What are the limits?** | [What it is not](#what-it-is-not) · [Coming next (not built yet)](#coming-next-not-built-yet) |
-| **How do I get it?** | [Status](#status) · [Contact](#contact) |
+| **How do I get it?** | [Status](#status) · [Contact](#contact) · [Support RedPill](#support-redpill) |
 
 ## Who it's for
 
@@ -281,7 +283,7 @@ before 17 December 2026, and says that too.
 
 ## Status
 
-Private beta (version 1.3.0, December 2026), all rights reserved. Built on garak 0.18.0, PyRIT 1.2.1, promptfoo
+Private beta (December 2026), all rights reserved. Built on garak 0.18.0, PyRIT 1.2.1, promptfoo
 0.128.0, AgentDojo 0.1.35, nuclei and LLM Guard, and ships Meta's Llama Prompt Guard 2 model, each under its own
 licence.
 
@@ -291,3 +293,8 @@ To request beta access, or reviewer access to the source, email
 **[beta@redpill-security.com](mailto:beta@redpill-security.com?subject=RedPill%20beta%20access)**. Say who you are and what you would like to test.
 
 You can also [open a request on GitHub](https://github.com/redpill-security/redpill-showcase/issues/new?title=Beta%20access%20request).
+
+## Support RedPill
+
+Like where this is going? [Buy us a coffee on Ko-fi](https://ko-fi.com/redpillsecurity). One coffee = one very bad day for a chatbot.
+A tip is a thank-you: it does not buy access, support or a better result.
