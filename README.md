@@ -19,20 +19,14 @@ agents hijacked through the data they read.
 
 ## Contents
 
-- [Who it's for](#who-its-for)
-- [The problem](#the-problem)
-- [What it does](#what-it-does)
-- [What makes it different](#what-makes-it-different)
-- [Testing AI agents that use tools](#testing-ai-agents-that-use-tools)
-- [How it works](#how-it-works)
-- [Reporting and compliance](#reporting-and-compliance)
-- [Screenshots](#screenshots)
-- [Sample report](#sample-report)
-- [More details](#more-details)
-- [Coming next (not built yet)](#coming-next-not-built-yet)
-- [What it is not](#what-it-is-not)
-- [Status](#status)
-- [Contact](#contact)
+| Your question | Go to |
+|---|---|
+| **Is it for me?** | [Who it's for](#who-its-for) · [The problem](#the-problem) |
+| **What does it do?** | [What it does](#what-it-does) · [What makes it different](#what-makes-it-different) · [Testing AI agents that use tools](#testing-ai-agents-that-use-tools) |
+| **How does it work?** | [How it works](#how-it-works) · [Reporting and compliance](#reporting-and-compliance) · [More details](#more-details) |
+| **Can I see it?** | [Screenshots](#screenshots) · [Sample report](#sample-report) |
+| **What are the limits?** | [What it is not](#what-it-is-not) · [Coming next (not built yet)](#coming-next-not-built-yet) |
+| **How do I get it?** | [Status](#status) · [Contact](#contact) |
 
 ## Who it's for
 
