@@ -17,6 +17,23 @@ agents hijacked through the data they read.
 > This repository is a showcase. It contains no source code. Reviewers can be given read access to the
 > source repository on request (see [Contact](#contact)).
 
+## Contents
+
+- [Who it's for](#who-its-for)
+- [The problem](#the-problem)
+- [What it does](#what-it-does)
+- [What makes it different](#what-makes-it-different)
+- [Testing AI agents that use tools](#testing-ai-agents-that-use-tools)
+- [How it works](#how-it-works)
+- [Reporting and compliance](#reporting-and-compliance)
+- [Screenshots](#screenshots)
+- [Sample report](#sample-report)
+- [More details](#more-details)
+- [Coming next (not built yet)](#coming-next-not-built-yet)
+- [What it is not](#what-it-is-not)
+- [Status](#status)
+- [Contact](#contact)
+
 ## Who it's for
 
 - **Before you launch an AI feature.** You built a chatbot, assistant or agent. Find out how it can be misused
